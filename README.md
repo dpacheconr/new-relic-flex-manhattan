@@ -1,4 +1,14 @@
-# New Relic Flex Integration Template for Manhattan Associates
+# ⚠️ This Repository Has Been Retired
+
+> **This repository has been moved to the official New Relic Flex examples.**
+>
+> Please use the example at: **[newrelic/nri-flex — examples/manhattan-associates](https://github.com/newrelic/nri-flex/tree/master/examples/manhattan-associates)**
+>
+> This repo is archived and no longer maintained.
+
+---
+
+## New Relic Flex Integration Template for Manhattan Associates
 
 > **⚠️ Important**: This is an **example template** for integrating New Relic Flex with Manhattan Associates systems. The configuration provided here is for demonstration purposes and must be customized for your specific Manhattan Active® environment and API endpoints.
 
